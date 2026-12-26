@@ -24,7 +24,7 @@ function downloadSave(raw: string, slot: number) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = `telecom-empire-slot-${slot + 1}.json`;
+  a.download = `last-mile-slot-${slot + 1}.json`;
   a.click();
   URL.revokeObjectURL(url);
 }

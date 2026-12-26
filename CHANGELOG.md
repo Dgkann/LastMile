@@ -13,6 +13,8 @@ Save schema 26, unchanged: existing 1.0.0 and 1.1.0 saves load without migration
 
 ### Changed
 
+- The game is now called Last Mile. Saves and settings in the browser are kept, and
+  exported saves are named `last-mile-slot-N.json`.
 - Karadeniz's service-standard deadline is 540 days instead of 450. In the
   release audit's six-seed campaign run with the careful policy, three campaigns
   finished instead of two; the other three still missed Karadeniz's deadline,

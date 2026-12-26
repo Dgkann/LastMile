@@ -18,7 +18,7 @@ async function startOperator(page: Page, companyName: string) {
 }
 
 test('starts an operator and exposes the core management screens', async ({ page }) => {
-  await expect(page.getByRole('heading', { name: 'Telecom Empire' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Last Mile' })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(
     true,
   );

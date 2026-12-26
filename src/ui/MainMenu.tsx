@@ -90,7 +90,9 @@ export default function MainMenu() {
 
   return (
     <div className="relative grid h-full w-full place-items-center overflow-hidden bg-[#0b1218]">
-      <h1 className="sr-only">Telecom Empire</h1>
+      <h1 className="sr-only" translate="no">
+        Last Mile
+      </h1>
       <button
         className="btn absolute right-3 top-3 z-20 px-2 py-1 text-xs"
         onClick={() => setLocale(locale === 'en' ? 'tr' : 'en')}
@@ -118,11 +120,12 @@ export default function MainMenu() {
           </div>
           <div
             aria-hidden="true"
+            translate="no"
             className="mt-3 text-6xl font-semibold leading-[0.92] tracking-[-0.035em] text-white/90"
           >
-            Telecom
+            Last
             <br />
-            <span className="text-[#79aaa5]">Empire</span>
+            <span className="text-[#79aaa5]">Mile</span>
           </div>
           <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-white/50">
             {locale === 'tr'
@@ -140,8 +143,8 @@ export default function MainMenu() {
               <div className="text-[11px] font-medium text-white/55">
                 {locale === 'tr' ? 'Şehrin bağlantısı senin elinde' : 'The city is in your hands'}
               </div>
-              <div aria-hidden="true" className="mt-1 font-display text-4xl font-semibold uppercase">
-                Telecom <span className="text-neon-cyan">Empire</span>
+              <div aria-hidden="true" translate="no" className="mt-1 font-display text-4xl font-semibold uppercase">
+                Last <span className="text-neon-cyan">Mile</span>
               </div>
             </div>
             <div className="mb-2">

@@ -1,4 +1,4 @@
-# Telecom Empire
+# Last Mile
 
 A browser tycoon game about running an ISP. You start with one core router, one
 POP and 200 customers in a single district, and grow from there by laying fibre,

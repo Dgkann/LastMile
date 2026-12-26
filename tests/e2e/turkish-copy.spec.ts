@@ -15,7 +15,7 @@ december jan feb apr jun jul aug sep oct nov dec`.split(/\s+/);
 const ALLOWED = ['Tier-1'];
 
 // Lists visible text, accessible names and tooltips that still read as English, and numbers grouped
-// with commas, which is English formatting.
+// with commas, which is English formatting. The game's name is marked translate="no" and left out.
 async function englishLeftovers(page: Page, where: string) {
   return page.evaluate(
     async ({ words, allowed, where }) => {
@@ -45,7 +45,8 @@ async function englishLeftovers(page: Page, where: string) {
       for (let node = walker.nextNode(); node; node = walker.nextNode()) {
         const parent = node.parentElement;
         const text = node.textContent?.trim();
-        if (text && parent && !parent.closest('script, style, title') && visible(parent)) check(text, 'text');
+        if (text && parent && !parent.closest('script, style, title, [translate="no"]') && visible(parent))
+          check(text, 'text');
       }
       for (const el of document.querySelectorAll('[aria-label], [title], [placeholder]')) {
         for (const attribute of ['aria-label', 'title', 'placeholder']) {
